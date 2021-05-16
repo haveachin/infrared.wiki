@@ -6,3 +6,25 @@ The binaries for different operating systems and architectures can be found on t
 
 ## Docker
 Infrared has an official [Docker Image](https://hub.docker.com/r/haveachin/infrared) that is hosted on Docker Hub. This image is automatically kept up to date with the master branch.
+
+## Docker Compose
+You could also deploy Infrared via Docker Compose. Here is an example `docker-compose.yml`:
+```yml
+version: "3"
+
+services:
+  infrared:
+    image: "haveachin/infrared"
+    container_name: "infrared"
+    restart: "unless-stopped"
+    stdin_open: true
+    tty: true
+    ports:
+      # Add more ports that you want to use here
+      - "25565:25565/tcp"
+    volumes:
+      - "/usr/local/infrared/configs:/configs"
+    environment:
+      INFRARED_CONFIG_PATH: "/configs"
+      INFRARED_RECEIVE_PROXY_PROTOCOL: "false"
+```
