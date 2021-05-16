@@ -6,8 +6,8 @@
 - [Go 1.16 or higher](https://golang.org/)
 ### Clone and Build
 ```shell script
-git clone https://github.com/haveachin/infrared.git &&
-cd infrared/cmd/infrared &&
+git clone https://github.com/haveachin/infrared.git
+cd infrared/cmd/infrared
 go build .
 ```
 
