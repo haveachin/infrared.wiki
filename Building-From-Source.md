@@ -1,7 +1,15 @@
 # How to build the project from source
 
-## Binaries
-To build your own binaries you should install to **have Go 1.16+ installed**.
+## Binary
+### Requirements
+- [Git](https://git-scm.com/)
+- [Go 1.16 or higher](https://golang.org/)
+### Clone and Build
+```shell script
+$ git clone https://github.com/haveachin/infrared.git
+$ cd infrared/cmd/infrared
+$ go build .
+```
 
 ## Docker
 Build the Docker container from master.
