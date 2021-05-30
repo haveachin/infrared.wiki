@@ -1,1 +1,0 @@
-**Infrared** - a Minecraft Proxy
